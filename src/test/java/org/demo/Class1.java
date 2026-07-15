@@ -24,7 +24,7 @@ public class Class1 {
 	@Test
 	public void test24() {
 	}
-	
+
 	public void webApplication() {
 		System.out.println("Selenium");
 	}
@@ -35,6 +35,18 @@ public class Class1 {
 
 	public void apiTesting() {
 		System.out.println("Postman");
+	}
+
+	public void actions() {
+		System.out.println("MouseOver");
+	}
+
+	public void robot() {
+		System.out.println("Keyboard");
+	}
+
+	public void waits() {
+		System.out.println("Static and Dynamic waits");
 	}
 
 }
