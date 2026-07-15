@@ -25,4 +25,15 @@ public class Class1 {
 	public void test24() {
 	}
 
+	public void actions() {
+		System.out.println("MouseOver");
+	}
+
+	public void robot() {
+		System.out.println("Keyboard");
+	}
+
+	public void waits() {
+		System.out.println("Static and Dynamic waits");
+	}
 }
