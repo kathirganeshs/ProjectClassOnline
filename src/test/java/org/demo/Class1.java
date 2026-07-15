@@ -24,5 +24,17 @@ public class Class1 {
 	@Test
 	public void test24() {
 	}
+	
+	public void webApplication() {
+		System.out.println("Selenium");
+	}
+
+	public void mobileApplication() {
+		System.out.println("Appium");
+	}
+
+	public void apiTesting() {
+		System.out.println("Postman");
+	}
 
 }
